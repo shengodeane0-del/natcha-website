@@ -8,6 +8,8 @@ Static site for Natcha Tong Nong Ga, registered NDIS provider 4050137180.
 | `index.html` | Home |
 | `services.html` | Services |
 | `about.html` | About us |
+| `registration-help.html` | NDIS registration help, paid service for other businesses |
+| `brokerage.html` | Brokerage for other providers, a separate service |
 | `style-guide.html` | Colours and type, reference only, not linked from the site |
 | `images/` | All site images |
 
@@ -38,6 +40,8 @@ Outfit for headings, 400 to 800. Inter for body, 400 to 600. Both load from Goog
 | Quick website referral | https://form.jotform.com/263176211907052 |
 | Full referral and consent | https://form.jotform.com/263157904227055 |
 | Support coordination referral | https://form.jotform.com/263157938828069 |
+| NDIS registration help, get to know you | https://form.jotform.com/263600288338056 |
+| Brokerage enquiry | https://form.jotform.com/263551372284055 |
 
 These are live. Copy them, do not retype them.
 
